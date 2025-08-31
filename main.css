@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Ajuste do Hero Carrossel */
+#heroCarousel .carousel-item img {
+    height: 90vh;
+    object-fit: cover;
+    /* mantém proporção, sem distorcer */
+}
+
+#heroCarousel .carousel-caption {
+    background: rgba(0, 0, 0, 0.4);
+    /* fundo semitransparente p/ dar contraste */
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.card img {
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background: #343a40;
+    color: white;
+    padding: 20px 0;
+}
